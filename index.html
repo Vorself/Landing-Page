@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>VORSELF — Portfolio Websites Built Different</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Zen+Dots&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,900;1,300;1,400&display=swap" rel="stylesheet" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ─── CURSOR ──────────────────────────────────────────────────────────── -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- ─── LOADER ─────────────────────────────────────────────────────────── -->
+<div id="loader">
+  <div class="loader-brand">
+    <span class="loader-brand-text">VORSELF</span>
+  </div>
+  <div class="loader-progress">
+    <div class="loader-progress-fill" id="loader-fill"></div>
+  </div>
+  <div class="loader-overlay" id="loader-overlay"></div>
+</div>
+
+<!-- ─── MOBILE MENU ─────────────────────────────────────────────────────── -->
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-menu-close" id="mobile-close">&#10005;</button>
+  <ul class="mobile-menu-links">
+    <li><a href="#about" onclick="closeMobileMenu()">About</a></li>
+    <!-- <li><a href="#showcase" onclick="closeMobileMenu()">Work</a></li> -->
+    <li><a href="#features" onclick="closeMobileMenu()">Services</a></li>
+    <li><a href="#process" onclick="closeMobileMenu()">Process</a></li>
+    <li><a href="#pricing" onclick="closeMobileMenu()">Pricing</a></li>
+    <li><a href="#cta" onclick="closeMobileMenu()">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ─── NAV ─────────────────────────────────────────────────────────────── -->
+<nav id="main-nav">
+  <a href="#" class="nav-logo">VORSELF</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <!-- <li><a href="#showcase">Work</a></li> -->
+    <li><a href="#features">Services</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+  </ul>
+  <a href="#cta" class="nav-cta">Start Now</a>
+  <div class="nav-hamburger" id="hamburger" role="button" aria-label="Menu">
+    <span></span><span></span>
+  </div>
+</nav>
+
+<!-- ─── HERO ─────────────────────────────────────────────────────────────── -->
+<section id="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-noise"></div>
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <div class="hero-eyebrow-line"></div>
+      <span class="hero-eyebrow-text">/// &middot; ///</span>
+    </div>
+    <h1 class="hero-brand">
+      <span class="hero-brand-line"><span class="hero-brand-word">VOR</span></span>
+      <span class="hero-brand-line"><span class="hero-brand-word">SELF</span></span>
+    </h1>
+    <p class="hero-tagline">
+      We craft <em>cinematic portfolio websites</em> for creators, developers &amp;
+      studios who refuse to blend in.
+    </p>
+    <div class="hero-actions">
+      <a href="#cta" class="btn-primary">
+        <span>Start Your Portfolio</span>
+        <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </a>
+      <a href="#showcase" class="btn-ghost">
+        View Work
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <path d="M2 7H12M12 7L8 3M12 7L8 11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-aside">
+    <div class="hero-stat">
+      <span class="hero-stat-num">98+</span>
+      <span class="hero-stat-label">Projects Shipped</span>
+    </div>
+    <div class="hero-stat-divider"></div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">4.9</span>
+      <span class="hero-stat-label">Avg. Rating</span>
+    </div>
+    <div class="hero-stat-divider"></div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">14d</span>
+      <span class="hero-stat-label">Avg. Delivery</span>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint">
+    <div class="scroll-line"></div>
+    Scroll to Explore
+  </div>
+</section>
+
+<!-- ─── MARQUEE ──────────────────────────────────────────────────────────── -->
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <div class="marquee-item">Premium Portfolio Design</div>
+    <div class="marquee-item">Cinematic Animations</div>
+    <div class="marquee-item">Bespoke Development</div>
+    <div class="marquee-item">Lightning Fast Delivery</div>
+    <div class="marquee-item">SEO Optimized</div>
+    <div class="marquee-item">Mobile First</div>
+    <div class="marquee-item">Clean Code</div>
+    <div class="marquee-item">Premium Portfolio Design</div>
+    <div class="marquee-item">Cinematic Animations</div>
+    <div class="marquee-item">Bespoke Development</div>
+    <div class="marquee-item">Lightning Fast Delivery</div>
+    <div class="marquee-item">SEO Optimized</div>
+    <div class="marquee-item">Mobile First</div>
+    <div class="marquee-item">Clean Code</div>
+  </div>
+</div>
+
+<!-- ─── ABOUT ────────────────────────────────────────────────────────────── -->
+<section id="about">
+  <div class="about-inner">
+    <div class="about-left reveal">
+      <div class="section-label">Our Philosophy</div>
+      <h2 class="about-headline">
+        Your work deserves a stage worthy of its
+        <span class="highlight" id="highlight-word">brilliance.</span>
+      </h2>
+      <div class="about-counter-row">
+        <div class="about-counter-item">
+          <div class="counter-value" data-target="98">0</div>
+          <div class="counter-label">Portfolios Built</div>
+        </div>
+        <div class="about-counter-item">
+          <div class="counter-value" data-target="100">0</div>
+          <div class="counter-label">Client Satisfaction</div>
+        </div>
+        <div class="about-counter-item">
+          <div class="counter-value" data-target="14">0</div>
+          <div class="counter-label">Avg Days</div>
+        </div>
+      </div>
+    </div>
+    <div class="about-right reveal">
+      <p class="about-philosophy">
+        At <strong>VORSELF</strong>, we believe a portfolio website should be more than a
+        collection of links. It should be an <strong>experience</strong>. A narrative.
+        A first impression that stops visitors mid-scroll and demands their attention.
+      </p>
+      <p class="about-philosophy">
+        We combine <strong>obsessive attention to design detail</strong> with precision
+        engineering to create portfolio websites that don't just look remarkable —
+        they feel alive.
+      </p>
+      <div class="about-pills">
+        <div class="pill">Designers</div>
+        <div class="pill">Developers</div>
+        <div class="pill">Photographers</div>
+        <div class="pill">Studios</div>
+        <div class="pill">Architects</div>
+        <div class="pill">Artists</div>
+        <div class="pill">Filmmakers</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SHOWCASE ─────────────────────────────────────────────────────────── -->
+<!-- <section id="showcase">
+  <div class="showcase-header">
+    <div>
+      <div class="section-label reveal">Selected Work</div>
+      <h2 class="showcase-title reveal">Portfolio<br/>Showcase</h2>
+    </div>
+    <p class="showcase-sub reveal">Every build is a unique expression. No templates, no shortcuts.</p>
+  </div>
+  <div class="showcase-grid">
+    <div class="showcase-card reveal">
+      <div class="card-bg mock-1">
+        <div class="mock-inner">
+          <div class="mock-nav-bar"><div class="mock-dot"></div><div class="mock-dot"></div><div class="mock-dot"></div></div>
+          <div class="mock-body">
+            <div class="mock-hero-text">ATELIER</div>
+            <div class="mock-sub w60"></div>
+            <div class="mock-sub w40"></div>
+            <div class="mock-img-block"></div>
+            <div class="mock-grid">
+              <div class="mock-card-block"></div>
+              <div class="mock-card-block"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card-overlay">
+        <div class="card-overlay-tag">Photography Studio</div>
+        <div class="card-overlay-title">Atelier Visual</div>
+        <a href="#" class="card-overlay-link">View Case Study &rarr;</a>
+      </div>
+    </div>
+    <div class="showcase-card reveal">
+      <div class="card-bg mock-2">
+        <div class="mock-inner">
+          <div class="mock-nav-bar"><div class="mock-dot"></div><div class="mock-dot"></div></div>
+          <div class="mock-body">
+            <div class="mock-hero-text sm">NEXUS<br/>DESIGN</div>
+            <div class="mock-sub w80" style="margin-top:10px"></div>
+            <div class="mock-sub w60"></div>
+            <div class="mock-img-block" style="height:55px;margin-top:12px"></div>
+          </div>
+        </div>
+      </div>
+      <div class="card-overlay">
+        <div class="card-overlay-tag">UI/UX Designer</div>
+        <div class="card-overlay-title">Nexus Design</div>
+        <a href="#" class="card-overlay-link">View Case Study &rarr;</a>
+      </div>
+    </div>
+    <div class="showcase-card reveal">
+      <div class="card-bg mock-3">
+        <div class="mock-inner">
+          <div class="mock-nav-bar"><div class="mock-dot"></div><div class="mock-dot"></div></div>
+          <div class="mock-body">
+            <div class="mock-hero-text sm">KODA</div>
+            <div class="mock-sub w40" style="margin-top:8px"></div>
+            <div class="mock-grid" style="margin-top:14px">
+              <div class="mock-card-block" style="height:55px"></div>
+              <div class="mock-card-block" style="height:55px"></div>
+              <div class="mock-card-block" style="height:30px"></div>
+              <div class="mock-card-block" style="height:30px"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card-overlay">
+        <div class="card-overlay-tag">Full-Stack Dev</div>
+        <div class="card-overlay-title">Koda Studio</div>
+        <a href="#" class="card-overlay-link">View Case Study &rarr;</a>
+      </div>
+    </div>
+    <div class="showcase-card showcase-card--wide reveal">
+      <div class="card-bg mock-4" style="height:200px">
+        <div class="mock-inner" style="width:90%;height:80%;display:flex;gap:20px;padding:16px;">
+          <div style="flex:1">
+            <div class="mock-hero-text sm" style="font-size:1.8rem">ORIGIN<br/>STUDIO</div>
+          </div>
+          <div style="flex:2;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-content:start;">
+            <div class="mock-card-block" style="height:60px"></div>
+            <div class="mock-card-block" style="height:60px"></div>
+            <div class="mock-card-block" style="height:60px"></div>
+          </div>
+        </div>
+      </div>
+      <div class="card-overlay card-overlay--row">
+        <div>
+          <div class="card-overlay-tag">Creative Agency</div>
+          <div class="card-overlay-title">Origin Studio</div>
+        </div>
+        <a href="#" class="card-overlay-link">View Case Study &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<!-- ─── FEATURES ─────────────────────────────────────────────────────────── -->
+<section id="features">
+  <div class="features-header">
+    <div class="features-title-block reveal">
+      <div class="section-label">What You Get</div>
+      <h2 class="features-title">Everything.<br/>Crafted.</h2>
+    </div>
+    <p class="features-intro reveal">
+      Every VORSELF portfolio is handcrafted with precision. No page builders,
+      no cookie-cutter themes. Just clean, purposeful code wrapped in
+      extraordinary design.
+    </p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card reveal">
+      <div class="feature-num">01</div>
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 2L2 7L12 12L22 7L12 2Z"/><path d="M2 17L12 22L22 17"/><path d="M2 12L12 17L22 12"/>
+        </svg>
+      </div>
+      <div class="feature-name">Custom Design</div>
+      <p class="feature-desc">Built from zero — no templates, no compromises. Your brand, your vision, executed with obsessive precision.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-num">02</div>
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21H16M12 17V21"/>
+        </svg>
+      </div>
+      <div class="feature-name">Responsive Layout</div>
+      <p class="feature-desc">Flawless across every screen size. Mobile, tablet, and desktop — each breakpoint refined individually.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-num">03</div>
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z"/>
+        </svg>
+      </div>
+      <div class="feature-name">Fast Performance</div>
+      <p class="feature-desc">Sub-second load times. Optimized assets, lazy loading, and GPU-accelerated animations that never lag.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-num">04</div>
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="12" r="3"/><path d="M12 1V3M12 21V23M4.22 4.22L5.64 5.64M18.36 18.36L19.78 19.78M1 12H3M21 12H23M4.22 19.78L5.64 18.36M18.36 5.64L19.78 4.22"/>
+        </svg>
+      </div>
+      <div class="feature-name">Motion Design</div>
+      <p class="feature-desc">Scroll-triggered animations, parallax effects, and micro-interactions that make your portfolio feel alive.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-num">05</div>
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M21 21L15 15M17 11C17 14.3137 14.3137 17 11 17C7.68629 17 5 14.3137 5 11C5 7.68629 7.68629 5 11 5C14.3137 5 17 7.68629 17 11Z"/>
+        </svg>
+      </div>
+      <div class="feature-name">SEO Ready</div>
+      <p class="feature-desc">Semantic HTML, structured data, and meta optimization built in from day one. Get found on Google.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-num">06</div>
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M16 18L22 12L16 6M8 6L2 12L8 18"/>
+        </svg>
+      </div>
+      <div class="feature-name">Clean Code</div>
+      <p class="feature-desc">Maintainable, commented, and documented code. Handoff-ready so you own every line of your site.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PROCESS ───────────────────────────────────────────────────────────── -->
+<section id="process">
+  <div class="process-inner">
+    <div class="section-label process-section-label reveal">How We Work</div>
+    <h2 class="process-title reveal">
+      From vision<br/><span>to launch.</span>
+    </h2>
+    <div class="process-steps">
+      <div class="process-step reveal">
+        <div class="step-num-dot">01</div>
+        <h3 class="step-title">Consultation</h3>
+        <p class="step-desc">We dive deep into your brand, work, and goals. Understanding you fully is the foundation of exceptional design.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num-dot">02</div>
+        <h3 class="step-title">Design Concept</h3>
+        <p class="step-desc">We craft a visual direction — layout, typography, color, and motion — uniquely architected for your identity.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num-dot">03</div>
+        <h3 class="step-title">Development</h3>
+        <p class="step-desc">Pixel-perfect implementation. Every animation, interaction, and breakpoint built with obsessive care.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num-dot">04</div>
+        <h3 class="step-title">Review &amp; Refine</h3>
+        <p class="step-desc">Two rounds of revisions ensure every detail aligns with your vision before we hit go.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num-dot">05</div>
+        <h3 class="step-title">Launch</h3>
+        <p class="step-desc">Deployment, SEO submission, and a full handoff. Your new portfolio is live and ready to impress.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PRICING ───────────────────────────────────────────────────────────── -->
+<section id="pricing">
+  <div class="pricing-inner">
+    <div class="pricing-header">
+      <div class="section-label reveal">Investment</div>
+      <h2 class="pricing-title reveal">Simple Pricing.<br/>Serious Results.</h2>
+      <p class="pricing-sub reveal">No hidden fees. No hourly billing. Just clear packages for every stage of your career.</p>
+    </div>
+    <div class="pricing-cards">
+      <div class="pricing-card reveal">
+        <div class="pricing-card-tag">Starter</div>
+        <div class="pricing-price"><sup>$</sup>1,200</div>
+        <div class="pricing-period">One-time &middot; 10 day delivery</div>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features-list">
+          <li>Up to 5 custom-designed pages</li>
+          <li>Responsive design (all devices)</li>
+          <li>Basic scroll animations</li>
+          <li>Contact form integration</li>
+          <li>SEO foundations</li>
+          <li>1 round of revisions</li>
+          <li>30-day post-launch support</li>
+        </ul>
+        <a href="#cta" class="pricing-btn">Get Started</a>
+      </div>
+      <div class="pricing-card featured reveal">
+        <div class="popular-badge">Most Popular</div>
+        <div class="pricing-card-tag">Professional</div>
+        <div class="pricing-price"><sup>$</sup>2,800</div>
+        <div class="pricing-period">One-time &middot; 14 day delivery</div>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features-list">
+          <li>Up to 10 custom-designed pages</li>
+          <li>Advanced motion design &amp; GSAP</li>
+          <li>Custom cursor &amp; micro-interactions</li>
+          <li>CMS integration (Contentful/Sanity)</li>
+          <li>Performance optimization</li>
+          <li>Full SEO setup &amp; sitemap</li>
+          <li>2 rounds of revisions</li>
+          <li>60-day post-launch support</li>
+        </ul>
+        <a href="#cta" class="pricing-btn">Get Started</a>
+      </div>
+      <div class="pricing-card reveal">
+        <div class="pricing-card-tag">Premium</div>
+        <div class="pricing-price"><sup>$</sup>5,500</div>
+        <div class="pricing-period">One-time &middot; 21 day delivery</div>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features-list">
+          <li>Unlimited pages &amp; sections</li>
+          <li>Cinematic 3D / WebGL elements</li>
+          <li>Bespoke interactive experiences</li>
+          <li>Custom CMS with live preview</li>
+          <li>Advanced analytics setup</li>
+          <li>Multi-language support</li>
+          <li>3 rounds of revisions</li>
+          <li>90-day priority support</li>
+        </ul>
+        <a href="#cta" class="pricing-btn">Get Started</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TESTIMONIALS ──────────────────────────────────────────────────────── -->
+<section id="testimonials">
+  <div class="testimonials-inner">
+    <div class="testimonials-header">
+      <div class="section-label reveal">Client Voice</div>
+      <h2 class="testimonials-title reveal">What creators<br/>are saying.</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">Working with VORSELF was unlike anything I'd experienced before. They didn't just build a website — they <strong>created an identity</strong>. My booking rate jumped 3&times; in the first month.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">LP</div>
+          <div>
+            <span class="testi-name">Lena Park</span>
+            <span class="testi-role">Luxury Wedding Photographer, Seoul</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">I landed a <strong>$40k contract</strong> two weeks after launch. The client told me my site was the reason they chose me over a larger agency. VORSELF is worth every cent.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">MR</div>
+          <div>
+            <span class="testi-name">Marcus Reid</span>
+            <span class="testi-role">Product Designer, London</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">The attention to detail is <strong>insane</strong>. Every animation, every hover state, every breakpoint — perfect. I've gotten more compliments on my site than my actual work.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">JW</div>
+          <div>
+            <span class="testi-name">Jordan Wu</span>
+            <span class="testi-role">Frontend Developer, NYC</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CTA ───────────────────────────────────────────────────────────────── -->
+<section id="cta">
+  <div class="cta-bg-text">Vs</div>
+  <div class="cta-inner">
+    <div class="cta-pre reveal">Ready to stand out</div>
+    <h2 class="cta-title reveal">
+      Your best<br/><span class="outline">work.</span><br/>Deserves<br/>better.
+    </h2>
+    <p class="cta-desc reveal">
+      Stop settling for templates. Let's build a portfolio that makes every visitor
+      stop, stare, and reach out.
+    </p>
+    <div class="cta-actions reveal">
+      <a href="mailto:hello@vorself.com" class="btn-dark"><span>Work With Us</span></a>
+      <a href="#showcase" class="btn-outline-dark">See Our Work</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ────────────────────────────────────────────────────────────── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <a href="#" class="footer-brand-name">VORSELF</a>
+        <p class="footer-brand-tagline">Portfolio websites for creators who refuse to blend in. Premium design, precision engineering, cinematic experiences.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="Twitter">&#120143;</a>
+          <a href="#" class="social-btn" aria-label="Instagram">ig</a>
+          <a href="#" class="social-btn" aria-label="Dribbble">db</a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#showcase">Work</a></li>
+          <li><a href="#features">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#">Portfolio Design</a></li>
+          <li><a href="#">Brand Identity</a></li>
+          <li><a href="#">Motion Design</a></li>
+          <li><a href="#">CMS Setup</a></li>
+          <li><a href="#">SEO Optimization</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <a href="mailto:hello@vorself.com" class="footer-contact-item">hello@vorself.com</a>
+        <a href="tel:+15551234567" class="footer-contact-item">+1 555 123 4567</a>
+        <a href="#" class="footer-contact-item">Schedule a Call &rarr;</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">
+        &copy; 2025 <span class="footer-copy-brand">VORSELF</span> &middot; All Rights Reserved
+      </div>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
